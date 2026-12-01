@@ -34,10 +34,6 @@ Computer Science student interested in backend engineering, software architectur
 
 A backend project focused on domain modeling, DDD tactical patterns, and Clean Architecture.
 
-### Midas
-
-An ASP.NET Core Web API project focused on authentication, session management, and backend application architecture.
-
 ---
 
 ## GitHub Statistics
