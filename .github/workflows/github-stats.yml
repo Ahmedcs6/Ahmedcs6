@@ -17,7 +17,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Generate stats card
+      - name: Generate GitHub Stats
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
@@ -26,12 +26,18 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Generate GitHub Streak
+        uses: DenverCoder1/github-readme-streak-stats@v1.8.1
+        with:
+          options: user=Ahmedcs6&theme=github-dark-blue&hide_border=true
+          path: profile/streak.svg
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add profile/stats.svg
+          git add profile/*.svg
           git commit -m "Update GitHub stats" || exit 0
           git push
 
