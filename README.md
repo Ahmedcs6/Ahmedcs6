@@ -39,7 +39,7 @@ A backend project focused on domain modeling, DDD tactical patterns, and Clean A
 ## GitHub Statistics
 
 <p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ahmedcs6&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img src="./profile/stats.svg" width="49%" alt="GitHub Stats" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=Ahmedcs6&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
