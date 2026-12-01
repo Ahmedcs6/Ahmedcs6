@@ -39,8 +39,8 @@ A backend project focused on domain modeling, DDD tactical patterns, and Clean A
 ## GitHub Statistics
 
 <p>
-  <img src="./profile/stats.svg" width="49%" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=Ahmedcs6&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="./profile/stats.svg" width="49%" alt="GitHub Stats" />
+  <img width="49%" src="./profile/streak.svg" alt="GitHub Streak"/>
 </p>
 
 ---
